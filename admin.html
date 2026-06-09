@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>🐟 Admin Panel</h2>
+
+    <a href="index.html">Dashboard</a>
+    <a href="admin.html" class="active">Admin</a>
+    <a href="devices.html">Devices</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="reports.html">Reports</a>
+    <a href="#" onclick="logout()">Logout</a>
+</div>
+
+<div class="main">
+
+    <h1>Admin Control Center</h1>
+
+    <!-- USERS -->
+    <div class="card">
+        <h2>Users</h2>
+        <div id="users">Loading users...</div>
+    </div>
+
+    <!-- DEVICES -->
+    <div class="card">
+        <h2>Devices</h2>
+        <div id="devices">Loading devices...</div>
+    </div>
+
+    <!-- OXYGEN DATA -->
+    <div class="card">
+        <h2>Oxygen Readings</h2>
+        <div id="readings">Loading data...</div>
+    </div>
+
+</div>
+
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/admin.js"></script>
+
+</body>
+</html>

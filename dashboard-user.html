@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>🐟Fish-Pond</h2>
+
+    <a href="dashboard-user.html" class="active">Dashboard</a>
+    <a href="#">My Pond</a>
+    <a href="#">Oxygen Data</a>
+    <a href="#" onclick="logout()">Logout</a>
+</div>
+
+<div class="main">
+
+    <h1>User Dashboard</h1>
+
+    <div class="card">
+        <h3>Oxygen Level</h3>
+        <p id="oxygen">Loading...</p>
+        <span class="label">Live Data Only</span>
+    </div>
+
+</div>
+
+<script type="module" src="js/auth.js"></script>
+<script type="module" src="js/dashboard-user.js"></script>
+
+</body>
+</html>

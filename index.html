@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fish Pond IoT Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>🐟Fish-Pond</h2>
+
+    <a href="index.html">Dashboard</a>
+    <a href="devices.html">Devices</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="reports.html">Reports</a>
+     <a href="login.html" onclick="logout()">Logout</a>
+</div>
+
+<div class="main">
+
+    <div class="topbar">
+        <h1>Dashboard</h1>
+        <p id="status">System Online 🟢</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Oxygen Level</h3>
+            <p id="oxygen">-- mg/L</p>
+            <span class="label">Live Sensor</span>
+        </div>
+
+        <div class="card">
+            <h3>Device Status</h3>
+            <p class="good">Online</p>
+            <span class="label">ESP32 Connected</span>
+        </div>
+
+        <div class="card">
+            <h3>Active Alerts</h3>
+            <p class="danger" id="alerts">0</p>
+            <span class="label">Critical + Warning</span>
+        </div>
+
+    </div>
+
+    <div class="chart-box">
+        <h2>Oxygen Trend</h2>
+        <canvas id="chart"></canvas>
+    </div>
+
+</div>
+
+<script type="module" src="js/dashboard.js"></script>
+</body>
+</html>
+
